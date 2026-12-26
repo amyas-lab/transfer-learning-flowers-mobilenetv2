@@ -198,8 +198,7 @@ inspect the input pipeline.
 
 ## 7. Discussion
 
-These are condensed from Part II of the notebook. Where a check changed a conclusion, this README has the corrected
-version.
+These are condensed from Part II of the notebook.
 
 **How were the augmentations chosen?**
 Flowers are recognized by petal shape, symmetry and colour, so augmentation should vary the viewpoint without changing
